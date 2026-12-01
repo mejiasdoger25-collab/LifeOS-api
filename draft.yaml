@@ -1,22 +1,29 @@
 models:
+
+  #FASE 1 — BÁSICA
   Administrador:
-    email: string
+    email: string unique
+    relationships:
+      hasMany: Usuario
 
   Usuario:
+    administrador_id: id:administrador nullable
     nombre: string
-    email: string
+    email: string unique
     edad: integer
     sexo: string
     altura: double
     peso: double
+    relationships:
+      hasMany: RegistroSueno, RegistroComida, RegistroActividad, RegistroEstadoAnimo, RespuestaUsuario, Amistad, PuntosXP, CanjeRecompensa, Conversacion
 
   RegistroSueno:
     usuario_id: id:usuario
-    fechaInicio: datetime
-    fechaFin: datetime
+    fecha_inicio: dateTime
+    fecha_fin: dateTime
     duracion: integer
-    interrupciones: integer nullable
-    sensacionDescanso: string nullable
+    interrupciones: integer
+    sensacion_descanso: string
 
   RegistroComida:
     usuario_id: id:usuario
@@ -25,14 +32,16 @@ models:
     proteinas: double
     carbohidratos: double
     grasas: double
-    tipoComida: string
+    tipo_comida: string
+    relationships:
+      hasOne: AnalisisComida
 
   RegistroActividad:
     usuario_id: id:usuario
     fecha: date
     tipo: string
     duracion: integer
-    gradoIntensidad: string
+    grado_intensidad: string
 
   RegistroEstadoAnimo:
     usuario_id: id:usuario
@@ -40,67 +49,86 @@ models:
     estado: string
     reflexion: text nullable
 
+
+
+  #(Ampliación) FASE 2 — CONTENIDO
   Contenido:
     tipo: string
     titulo: string
-    url: string nullable
-    fechaPublicacion: date
+    url: string
+    fecha_publicacion: date
+    relationships:
+      hasMany: PreguntaEncuesta
 
   PreguntaEncuesta:
     contenido_id: id:contenido
-    enunciado: text
+    enunciado: string
     tipo: string
+    relationships:
+      hasMany: OpcionRespuesta, RespuestaUsuario
 
   OpcionRespuesta:
-    pregunta_id: id:pregunta_encuesta
+    pregunta_encuesta_id: id:pregunta_encuesta
     texto: string
-    esCorrecta: boolean
+    es_correcta: boolean
+    relationships:
+      hasMany: RespuestaUsuario
 
   RespuestaUsuario:
     usuario_id: id:usuario
-    pregunta_id: id:pregunta_encuesta
-    opcion_id: id:opcion_respuesta
-    fecha: datetime
+    pregunta_encuesta_id: id:pregunta_encuesta
+    opcion_respuesta_id: id:opcion_respuesta
+    fecha: dateTime
 
+
+
+  #(Ampliación) FASE 3 — SOCIAL
   Amistad:
     usuario_id: id:usuario
     amigo_id: id:usuario
     estado: string
-    fecha: datetime
+    fecha: dateTime
 
   Mensaje:
     emisor_id: id:usuario
     receptor_id: id:usuario
     texto: text
-    fechaEnvio: datetime
+    fecha_envio: dateTime
 
-  PuntosXp:
+  PuntosXP:
     usuario_id: id:usuario
     cantidad: integer
     motivo: string
-    fecha: datetime
+    fecha: dateTime
 
   Recompensa:
     nombre: string
     tipo: string
-    costePuntos: integer
+    coste_puntos: integer
+    relationships:
+      hasMany: CanjeRecompensa
 
   CanjeRecompensa:
     usuario_id: id:usuario
     recompensa_id: id:recompensa
-    fecha: datetime
+    fecha: dateTime
 
+
+
+  #(Ampliación) FASE 4 — IA
   Conversacion:
     usuario_id: id:usuario
-    fechaInicio: datetime
+    fecha_inicio: dateTime
+    relationships:
+      hasMany: MensajeChatbot
 
   MensajeChatbot:
     conversacion_id: id:conversacion
     autor: string
     texto: text
-    fecha: datetime
+    fecha: dateTime
 
   AnalisisComida:
-    registro_comida_id: id:registro_comida nullable
-    imagenUrl: string
+    registro_comida_id: id:registro_comida unique
+    imagen_url: string
     confianza: double

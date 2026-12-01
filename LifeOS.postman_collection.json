@@ -1,0 +1,2091 @@
+{
+  "info": {
+    "_postman_id": "103d2d55-34b5-42be-8d8c-e79d93ec231a",
+    "name": "LifeOS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58520558",
+    "_collection_link": "https://go.postman.co/collection/58520558-103d2d55-34b5-42be-8d8c-e79d93ec231a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "fase 1",
+      "item": [
+        {
+          "name": "Usuario",
+          "item": [
+            {
+              "name": "GetUsuarioDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/usuarios/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetUsuarioList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/usuarios",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateUsuario",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/usuarios",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "usuarios"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateUsusario",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/usuarios/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteUsuario",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/usuarios/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "usuarios",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Administrador",
+          "item": [
+            {
+              "name": "GetAdministradorDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/administradores/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "administradores",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetAdministradorList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/administradores",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "administradores"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateAdministrador",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/administradores",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "administradores"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateAdministrador",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/administradores/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "administradores",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteAdministrador",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/administradores/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "administradores",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RegistroSueno",
+          "item": [
+            {
+              "name": "GetRegistroSuenoDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-sueno/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-sueno",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "RegistroSuenoList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-sueno",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-sueno"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateRegistroSueno",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-sueno",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-sueno"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateRegistroSueno",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-sueno/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-sueno",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteRegistroSueno",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-sueno/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-sueno",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RegistroComida",
+          "item": [
+            {
+              "name": "GetRegistroComidaList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-comida",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-comida"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetRegistroComidaDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-comida/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-comida",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateRegistroComida",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-comida",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-comida"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateRegistroComida",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-comida/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-comida",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteRegistroComida",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-comida/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-comida",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RegistroActividad",
+          "item": [
+            {
+              "name": "GetRegistroActividadList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-actividad",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-actividad"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetRegistroActividadDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-actividad/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-actividad",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateRegistroActividad",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-actividad",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-actividad"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateRegistroActividad",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-actividad/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-actividad",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteRegistroActividad",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-actividad/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-actividad",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RegistroEstadoAnimo",
+          "item": [
+            {
+              "name": "GetRegistroEstadoAnimoList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-estado-animo",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-estado-animo"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetRegistroEstadoAnimoDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-estado-animo/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-estado-animo",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateRegistroEstadoAnimo",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-estado-animo",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-estado-animo"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateRegistroEstadoAnimo",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-estado-animo/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-estado-animo",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteRegistroEstadoAnimo",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/registros-estado-animo/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "registros-estado-animo",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fase 2",
+      "item": [
+        {
+          "name": "Contenido",
+          "item": [
+            {
+              "name": "GetContenidoList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/contenidos",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "contenidos"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetContenidoDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/contenidos/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "contenidos",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateContenido",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/contenidos",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "contenidos"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateContenido",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/contenidos/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "contenidos",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteContenido",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/contenidos/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "contenidos",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "PreguntaEncuesta",
+          "item": [
+            {
+              "name": "GetPreguntaEncuestaList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/preguntas-encuesta",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "preguntas-encuesta"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetPreguntaEncuestaDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/preguntas-encuesta/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "preguntas-encuesta",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreatePreguntaEncuesta",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/preguntas-encuesta",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "preguntas-encuesta"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdatePreguntaEncuesta",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/preguntas-encuesta/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "preguntas-encuesta",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeletePreguntaEncuesta",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/preguntas-encuesta/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "preguntas-encuesta",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "OpcionRespuesta",
+          "item": [
+            {
+              "name": "GetOpcionRespuestaList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/opciones-respuesta",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "opciones-respuesta"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetOpcionRespuestaDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/opciones-respuesta/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "opciones-respuesta",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateOpcionRespuesta",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/opciones-respuesta",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "opciones-respuesta"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateOpcionRespuesta",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/opciones-respuesta/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "opciones-respuesta",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteOpcionRespuesta",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/opciones-respuesta/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "opciones-respuesta",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "RespuestaUsuario",
+          "item": [
+            {
+              "name": "GetRespuestaUsuarioList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/respuestas-usuario",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "respuestas-usuario"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetRespuestaUsuarioDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/respuestas-usuario/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "respuestas-usuario",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateRespuestaUsuario",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/respuestas-usuario",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "respuestas-usuario"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateRespuestaUsuario",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/respuestas-usuario/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "respuestas-usuario",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteRespuestaUsuario",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/respuestas-usuario/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "respuestas-usuario",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fase 3",
+      "item": [
+        {
+          "name": "CanjeRecompensas",
+          "item": [
+            {
+              "name": "GetCanjeRecompensasList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/canjes-recompensa",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "canjes-recompensa"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetCanjeRecompensasDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/canjes-recompensa/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "canjes-recompensa",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateCanjeRecompensas",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/canjes-recompensa",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "canjes-recompensa"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateCanjeRecompensas",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/canjes-recompensa/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "canjes-recompensa",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteCanjeRecompensas",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/canjes-recompensa/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "canjes-recompensa",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "PuntosXP",
+          "item": [
+            {
+              "name": "GetPuntosXPList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/puntos-xp",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "puntos-xp"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetPuntosXPDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/puntos-xp/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "puntos-xp",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreatePuntosXP",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/puntos-xp",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "puntos-xp"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdatePuntosXP",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/puntos-xp/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "puntos-xp",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeletePuntosXP",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/puntos-xp/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "puntos-xp",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Amistad",
+          "item": [
+            {
+              "name": "GetAmistadList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/amistades",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "amistades"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetAmistadDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/amistades/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "amistades",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateAmistad",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/amistades",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "amistades"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateAmistad",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/amistades/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "amistades",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteAmistad",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/amistades/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "amistades",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Recompensa",
+          "item": [
+            {
+              "name": "GetRecompensaList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/recompensas",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "recompensas"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetRecompensaDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/recompensas/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "recompensas",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateRecompensa",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/recompensas",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "recompensas"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateRecompensa",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/recompensas/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "recompensas",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteRecompensa",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/recompensas/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "recompensas",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "Mensaje",
+          "item": [
+            {
+              "name": "GetMensajeList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetMensajeDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateMensaje",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateMensaje",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteMensaje",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fase 4",
+      "item": [
+        {
+          "name": "Conversacion",
+          "item": [
+            {
+              "name": "GetConversacionList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/conversaciones",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "conversaciones"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetConversacionDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/conversaciones/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "conversaciones",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateConversacion",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/conversaciones",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "conversaciones"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateConversacion",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/conversaciones/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "conversaciones",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteConversacion",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/conversaciones/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "conversaciones",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "MensajeChatBot",
+          "item": [
+            {
+              "name": "GetMensajeChatBotList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes-chatbot",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes-chatbot"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetMensajeChatBotDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes-chatbot/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes-chatbot",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateMensajeChatBot",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes-chatbot",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes-chatbot"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateMensajeChatBot",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes-chatbot/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes-chatbot",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteMensajeChatBot",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/mensajes-chatbot/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "mensajes-chatbot",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "AnalisisComida",
+          "item": [
+            {
+              "name": "GetAnalisisComidaList",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/analisis-comida",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "analisis-comida"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "GetAnalisisComidaDetail",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/analisis-comida/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "analisis-comida",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "CreateAnalisisComida",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/analisis-comida",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "analisis-comida"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "UpdateAnalisisComida",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/analisis-comida/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "analisis-comida",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "DeleteAnalisisComida",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{API_BASE_URL}}/analisis-comida/:id",
+                  "host": [
+                    "{{API_BASE_URL}}"
+                  ],
+                  "path": [
+                    "analisis-comida",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "",
+                      "description": "ID del recurso"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "API_BASE_URL",
+      "value": "http://localhost:8000/api",
+      "type": "string",
+      "description": "URL base de la API de LifeOS (Laravel). Cambia el host/puerto segun el entorno (local, staging, produccion) y todos los endpoints de la coleccion se actualizan automaticamente."
+    }
+  ]
+}
